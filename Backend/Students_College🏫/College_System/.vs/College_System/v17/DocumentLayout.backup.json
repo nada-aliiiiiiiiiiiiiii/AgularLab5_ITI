@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\services\\studentss\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:services\\studentss\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\services\\autho\\iauthoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:services\\autho\\iauthoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\services\\studentss\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:services\\studentss\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\departments_subjects\\departmentback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:departments_subjects\\departmentback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\departments_subjects\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:departments_subjects\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\students\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:students\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\services\\autho\\authoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:services\\autho\\authoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\college_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:college_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\departments_subjects\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:departments_subjects\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\departments_subjects\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:departments_subjects\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\departments_subjects\\departmentsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:departments_subjects\\departmentsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\subjects\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:subjects\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\subjects\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:subjects\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\models\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:models\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|c:\\users\\admin\\desktop\\lab_04\\backend\\students_college\uD83C\uDFEB\\college_system\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEEF3EBF-635C-4498-8070-EB960C153FEE}|College_System.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Auto_Email.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\Message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\EmailConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\IEmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthoService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Autho\\IAuthoService.cs",
+              "RelativeDocumentMoniker": "Services\\Autho\\IAuthoService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Autho\\IAuthoService.cs",
+              "RelativeToolTip": "Services\\Autho\\IAuthoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T08:22:19.3Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAQwJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T06:52:12.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Studentss\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Studentss\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Studentss\\StudentService.cs",
+              "RelativeToolTip": "Services\\Studentss\\StudentService.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowIYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:39:42.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:20:53.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Students\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "Students\\StudentDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Students\\StudentDTO.cs",
+              "RelativeToolTip": "Students\\StudentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:36:49.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentBack.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentBack.cs",
+              "RelativeDocumentMoniker": "Departments_Subjects\\DepartmentBack.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentBack.cs",
+              "RelativeToolTip": "Departments_Subjects\\DepartmentBack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:38:16.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\Department.cs",
+              "RelativeDocumentMoniker": "Departments_Subjects\\Department.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\Department.cs",
+              "RelativeToolTip": "Departments_Subjects\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:38:15.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Studentss\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Studentss\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Studentss\\IStudentService.cs",
+              "RelativeToolTip": "Services\\Studentss\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:16:47.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "College_System.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\College_System.csproj",
+              "RelativeDocumentMoniker": "College_System.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\College_System.csproj",
+              "RelativeToolTip": "College_System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T10:28:41.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T12:08:44.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "Departments_Subjects\\IDepartmentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\IDepartmentService.cs",
+              "RelativeToolTip": "Departments_Subjects\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:39:11.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:37:23.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:01:37.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthoService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Autho\\AuthoService.cs",
+              "RelativeDocumentMoniker": "Services\\Autho\\AuthoService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Services\\Autho\\AuthoService.cs",
+              "RelativeToolTip": "Services\\Autho\\AuthoService.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAkwCIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:02:22.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DepartmentSubject.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentSubject.cs",
+              "RelativeDocumentMoniker": "Departments_Subjects\\DepartmentSubject.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentSubject.cs",
+              "RelativeToolTip": "Departments_Subjects\\DepartmentSubject.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:39:05.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISubjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Subjects\\ISubjectService.cs",
+              "RelativeDocumentMoniker": "Subjects\\ISubjectService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Subjects\\ISubjectService.cs",
+              "RelativeToolTip": "Subjects\\ISubjectService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:37:52.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SubjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Subjects\\SubjectService.cs",
+              "RelativeDocumentMoniker": "Subjects\\SubjectService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Subjects\\SubjectService.cs",
+              "RelativeToolTip": "Subjects\\SubjectService.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:37:49.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Departments_Subjects\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Departments_Subjects\\DepartmentService.cs",
+              "RelativeToolTip": "Departments_Subjects\\DepartmentService.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T08:39:13.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AutoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\AutoMapper.cs",
+              "RelativeDocumentMoniker": "AutoMapper.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\AutoMapper.cs",
+              "RelativeToolTip": "AutoMapper.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAcAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T06:53:37.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Models\\Response.cs",
+              "RelativeDocumentMoniker": "Models\\Response.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Models\\Response.cs",
+              "RelativeToolTip": "Models\\Response.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T06:49:28.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Auto_Email.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Auto_Email.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Auto_Email.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Auto_Email.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Auto_Email.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-06T10:44:12.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\Message.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\Message.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:44:41.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmailConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\EmailConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\EmailConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\EmailConfiguration.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Models\\EmailConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:44:22.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\IEmailService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\IEmailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:44:20.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\EmailService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\user\\Desktop\\BackEnd\\projects\\Students_College\uD83C\uDFEB\\Auto_Email\\Services\\EmailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:44:15.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Lab_04\\Backend\\Students_College\uD83C\uDFEB\\College_System\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDBContext.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-06T10:30:37.744Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

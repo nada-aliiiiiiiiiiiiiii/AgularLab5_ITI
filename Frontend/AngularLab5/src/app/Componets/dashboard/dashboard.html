@@ -1,0 +1,29 @@
+<div class="container mt-5">
+
+  <h2 class="text-center mb-4 fw-bold text-success">
+    Dashboard
+  </h2>
+
+  <div class="row justify-content-center">
+
+    <!-- Students Card -->
+    <div class="col-md-4">
+      <div class="card shadow-lg p-4 text-center dashboard-card"
+           (click)="goTo('students')">
+        <i class="bi bi-people icon"></i>
+        <h4 class="mt-3">Manage Students</h4>
+      </div>
+    </div>
+
+    <!-- Departments Card -->
+    <div class="col-md-4">
+      <div class="card shadow-lg p-4 text-center dashboard-card"
+           (click)="goTo('departments')">
+        <i class="bi bi-building icon"></i>
+        <h4 class="mt-3">Manage Departments</h4>
+      </div>
+    </div>
+
+  </div>
+
+</div>

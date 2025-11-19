@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <div class="card shadow p-4">
+
+    <h3 class="mb-3">Add Department</h3>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+
+      <label>Name</label>
+      <input class="form-control mb-3" formControlName="department_name">
+
+      <button class="btn btn-success w-100">Add</button>
+
+    </form>
+
+  </div>
+</div>

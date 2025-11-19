@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "College_System", "College_System.csproj", "{AEEF3EBF-635C-4498-8070-EB960C153FEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auto_Email", "..\Auto_Email\Auto_Email.csproj", "{326D2E19-AD81-48A7-A03B-0DF9FBBB9E17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEEF3EBF-635C-4498-8070-EB960C153FEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEEF3EBF-635C-4498-8070-EB960C153FEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEEF3EBF-635C-4498-8070-EB960C153FEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEEF3EBF-635C-4498-8070-EB960C153FEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{326D2E19-AD81-48A7-A03B-0DF9FBBB9E17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{326D2E19-AD81-48A7-A03B-0DF9FBBB9E17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{326D2E19-AD81-48A7-A03B-0DF9FBBB9E17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{326D2E19-AD81-48A7-A03B-0DF9FBBB9E17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8AFE9B8-AA09-459B-B866-AABD121C016C}
+	EndGlobalSection
+EndGlobal

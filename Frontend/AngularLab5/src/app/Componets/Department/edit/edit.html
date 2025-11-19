@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <div class="card shadow p-4">
+
+    <h2>Edit Department</h2>
+
+    <form (ngSubmit)="onSubmit()">
+
+      <div class="mb-3">
+        <label>Name</label>
+        <input class="form-control" [(ngModel)]="department_name" name="department_name" required>
+      </div>
+
+      <div class="mb-3">
+        <label>Subjects IDs (comma-separated)</label>
+        <input class="form-control" [(ngModel)]="subjectsInput" name="subjects" placeholder="e.g. 1,2">
+      </div>
+
+      <button class="btn btn-success">Save Changes</button>
+    </form>
+
+  </div>
+</div>
